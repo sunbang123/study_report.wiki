@@ -1,6 +1,17 @@
 ### 2024‐01‐10
 - 유니티 닷지게임 완성!
 
+<img width="600" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/a19145d1-5fd3-4689-ad24-386a3f3784a6">
+<br />
+
+> 대각선에서 날아오는 탄알을 피함.
+
+> 시간 흐름을 점수로 기록함.
+
+<img width="306" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/06342dd4-c16c-44c0-8d4a-d04e29c90308">
+
+> 탄알에 맞았을때 게임이 종료됨. Best Score는 로컬에서 저장됨.
+
 ### 2024‐01‐11
 - [벡터 정리](https://github.com/sunbang123/SunHaStudy/blob/main/unitystudy/09.jpg)
 
