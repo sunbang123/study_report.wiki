@@ -20,3 +20,8 @@ https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b8
 ### 2024-01-20
 
 좀비 서바이벌 제작 시작!
+
+- Blender 2회차
+
+<img width="365" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/a4316c34-04a8-4ade-9194-879eb55215b0">
+
