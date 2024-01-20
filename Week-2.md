@@ -16,3 +16,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b8
 ### 2024-01-19
 
 유니런 완성!
+
+### 2024-01-20
+
+좀비 서바이벌 제작 시작!
