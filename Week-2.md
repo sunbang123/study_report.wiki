@@ -30,7 +30,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b8
 - 창작 게임 제작 시작!
 - 게임 이름: Ball Maker
 - 게임 규칙: 추락하는 같은 모양의 공을 합쳐서 큰 공을 만듦. 공을 떨어트릴때마다 점수가 오름.
-- 참고: (멜론메이커)https://play.google.com/store/apps/details?id=com.superbox.aos.suikagame&hl=ko&gl=US
+- 참고: ![멜론메이커](https://play.google.com/store/apps/details?id=com.superbox.aos.suikagame&hl=ko&gl=US)
 
 https://github.com/sunbang123/sunha_report/assets/93497158/b982232b-ec7f-44c4-8d67-09343d186661
 
