@@ -19,7 +19,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b8
 
 ### 2024-01-20
 
-좀비 서바이벌 제작 시작!
+#### 좀비 서바이벌 제작 시작!
 
 - Blender 2회차
 
@@ -27,7 +27,13 @@ https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b8
 
 ### 2024-01-23
 
-- 창작 게임 제작 시작!
+- 좀비 서바이벌 제작 2회차
+
+https://github.com/sunbang123/sunha_report/assets/93497158/6984e129-e349-424c-898d-aa344bf79bf6
+
+> cine machine 컴포넌트로 brain camera와 virtual camera를 배치하여 캐릭터가 움직일때마다 화면이 이동하도록 만듦.
+
+#### 창작 게임 제작 시작!
 - 게임 이름: Ball Maker
 - 게임 규칙: 추락하는 같은 모양의 공을 합쳐서 큰 공을 만듦. 공을 떨어트릴때마다 점수가 오름.
 - 참고: [멜론메이커](https://play.google.com/store/apps/details?id=com.superbox.aos.suikagame&hl=ko&gl=US)
