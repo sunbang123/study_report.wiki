@@ -14,6 +14,7 @@
 
 ### 2024‐01‐11
 - [벡터 정리](https://github.com/sunbang123/SunHaStudy/blob/main/unitystudy/09.jpg)
+- 내용: 벡터의 정규화, 벡터의 뺄셈, 벡터의 내적 외적, 벡터 메소드
 
 ### 2024‐01‐13
 - 유니런 게임 만들기 시작
