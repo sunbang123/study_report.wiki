@@ -47,7 +47,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b982232b-ec7f-44c4-8d
 
 - blender 4회차
 
-<img width="302" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/9b6e4e65-2fb4-4cf2-bb35-8e9620c91aa8">
+<img width="286" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/410db577-6528-4d45-bedc-1c6f2abcdf80">
 
 - 좀비 서바이벌
 
