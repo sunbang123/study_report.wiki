@@ -42,3 +42,9 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b982232b-ec7f-44c4-8d
 - blender 3회차
 
 <img width="281" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/87262226-c541-4b79-9dcc-d2fdcacbdc5c">
+
+### 2024-01-26
+
+- blender 4회차
+
+<img width="302" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/9b6e4e65-2fb4-4cf2-bb35-8e9620c91aa8">
