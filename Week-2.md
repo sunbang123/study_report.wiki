@@ -1,10 +1,5 @@
 ### 2024-01-17
 
-- Blender로 Dodge 캐릭터 디자인
-<img height="150" alt="스크린샷 2024-01-17 140604d" src="https://github.com/sunbang123/sunha_report/assets/93497158/7fac83cd-286c-4fc6-ba34-255878ceabbc">
-
-***
-
 - Dodge 게임 규칙 수정
 
 https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b863-0a229dffb6ff
