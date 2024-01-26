@@ -20,3 +20,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b0a886ff-0d66-4c4f-ae
 - 밝은 주황색(몸통)이 메인. shift + LClick으로 선택
 - ctrl + L : link/transferdata = 데이터를 연결하거나, 복사함.
 - copy modifier을 누르면 modifier가 복사됨.
+
+<img width="184" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/bb0651e1-7422-48de-96e9-13438dc3412e">
+
+- mirror object는 거울 반사 기준이 될 오브젝트를 표시
