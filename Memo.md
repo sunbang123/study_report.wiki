@@ -15,7 +15,7 @@ private float m_move;
 
 ### blender
 
-https://github.com/sunbang123/sunha_report/assets/93497158/871c018d-b583-4e1b-9df8-002a21ce515d
+https://github.com/sunbang123/sunha_report/assets/93497158/b0a886ff-0d66-4c4f-ae49-99e80f22c3b7
 
 - 밝은 주황색(몸통)이 메인. shift + LClick으로 선택
 - ctrl + L : link/transferdata = 데이터를 연결하거나, 복사함.
