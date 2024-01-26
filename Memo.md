@@ -24,3 +24,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b0a886ff-0d66-4c4f-ae
 <img width="184" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/bb0651e1-7422-48de-96e9-13438dc3412e">
 
 - mirror object는 거울 반사 기준이 될 오브젝트를 표시
+
+https://github.com/sunbang123/sunha_report/assets/93497158/ac404c3a-0ee3-43ca-8217-12e7bf7baf27
+
+- ctrl + A -> scale : 모든 scale을 1:1로 바꿔준다! 에러가 안나게 함.
