@@ -19,4 +19,4 @@ https://github.com/sunbang123/sunha_report/assets/93497158/871c018d-b583-4e1b-9d
 
 - 밝은 주황색(몸통)이 메인. shift + LClick으로 선택
 - ctrl + L : link/transferdata = 데이터를 연결하거나, 복사함.
-copy modifier을 누르면 modifier가 복사됨.
+- copy modifier을 누르면 modifier가 복사됨.
