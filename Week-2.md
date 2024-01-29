@@ -58,3 +58,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b982232b-ec7f-44c4-8d
 https://github.com/sunbang123/sunha_report/assets/93497158/27d728b4-c99e-47f6-bd17-d6550bc9fb86
 
 > Gun Shot(총 손잡이 배치, Shot 이펙트)
+
+### 2024-01-29
+
+<img width="238" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/170b2334-5a78-4130-82b5-5bafee2b25d9">
