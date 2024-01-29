@@ -1,3 +1,5 @@
+# Dodge
+
 ### 2024-01-17
 
 - Dodge 게임 규칙 수정
@@ -62,3 +64,5 @@ https://github.com/sunbang123/sunha_report/assets/93497158/27d728b4-c99e-47f6-bd
 ### 2024-01-29
 
 <img width="238" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/170b2334-5a78-4130-82b5-5bafee2b25d9">
+
+Dodge Player 제작
