@@ -1,1 +1,23 @@
-dfsdf
+### 2024-01-25
+
+- blender 3회차
+
+<img width="281" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/87262226-c541-4b79-9dcc-d2fdcacbdc5c">
+
+### 2024-01-26
+
+- blender 4회차
+
+<img width="286" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/410db577-6528-4d45-bedc-1c6f2abcdf80">
+
+- 좀비 서바이벌
+
+https://github.com/sunbang123/sunha_report/assets/93497158/27d728b4-c99e-47f6-bd17-d6550bc9fb86
+
+> Gun Shot(총 손잡이 배치, Shot 이펙트)
+
+### 2024-01-29
+
+<img width="238" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/170b2334-5a78-4130-82b5-5bafee2b25d9">
+
+Dodge Player 제작
