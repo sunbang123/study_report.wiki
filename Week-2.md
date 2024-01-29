@@ -40,3 +40,5 @@ https://github.com/sunbang123/sunha_report/assets/93497158/6984e129-e349-424c-89
 - 참고: [멜론메이커](https://play.google.com/store/apps/details?id=com.superbox.aos.suikagame&hl=ko&gl=US)
 
 https://github.com/sunbang123/sunha_report/assets/93497158/b982232b-ec7f-44c4-8d67-09343d186661
+
+> 공 생성, 떨어트리기 구현. 
