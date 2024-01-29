@@ -22,4 +22,8 @@ https://github.com/sunbang123/sunha_report/assets/93497158/27d728b4-c99e-47f6-bd
 
 <img width="238" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/170b2334-5a78-4130-82b5-5bafee2b25d9">
 
-Dodge Player 제작
+> Dodge Player 제작
+
+<img width="413" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/f28aa988-01fb-4d19-bfc4-af53fd21e29e">
+
+> Dodge UI prototype
