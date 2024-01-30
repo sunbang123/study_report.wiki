@@ -1,6 +1,6 @@
 ### 2024-01-17
 
-- Dodge 게임 규칙 수정
+#### Dodge 게임 규칙 수정
 
 https://github.com/sunbang123/sunha_report/assets/93497158/d03436bb-2a45-4e4e-b863-0a229dffb6ff
 
@@ -33,13 +33,13 @@ https://github.com/sunbang123/sunha_report/assets/93497158/17850304-4afd-488d-aa
 3. 좀비의 이동 속도와 공격력, 체력은 랜덤지정
 4. 강하고 빠른 좀비일수록 피부 색깔이 붉어짐
 
-- Blender 2회차
+#### Blender 2회차
 
 <img width="365" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/a4316c34-04a8-4ade-9194-879eb55215b0">
 
 ### 2024-01-23
 
-- 좀비 서바이벌 제작 2회차
+#### 좀비 서바이벌 제작 2회차
 
 https://github.com/sunbang123/sunha_report/assets/93497158/6984e129-e349-424c-898d-aa344bf79bf6
 
