@@ -5,6 +5,7 @@
 - 파티클효과
 - base
 - navMeshAgent
+- 애니메이터
 
 * * *
 
