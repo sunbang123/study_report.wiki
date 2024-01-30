@@ -45,6 +45,12 @@ https://github.com/sunbang123/sunha_report/assets/93497158/6984e129-e349-424c-89
 
 > cine machine 컴포넌트로 brain camera와 virtual camera를 배치하여 캐릭터가 움직일때마다 화면이 이동하도록 만듦.
 
+##### 시네머신의 원리
+- 브레인 카메라(Brain Camera): 게임 월드를 촬영함.
+- 가상 카메라(Virtual Camera): 브레인 카메라의 분신역할. 활성화와 비활성화를 통해 설정값과 위치를 제공함. 가상 카메라의 컴포넌트는 Follow 필드와 Look At필드를 사용함.
+  - Follow 필드: 카메라가 움직이면서 추적할 대상을 할당
+  - Look At 필드: 카메라가 회전하면서 조준할 대상을 할당 
+
 #### 창작 게임 제작 시작!
 - 게임 이름: Ball Maker
 - 게임 규칙: 추락하는 같은 모양의 공을 합쳐서 큰 공을 만듦. 공을 떨어트릴때마다 점수가 오름.
