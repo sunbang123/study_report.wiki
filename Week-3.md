@@ -38,3 +38,10 @@ https://github.com/sunbang123/sunha_report/assets/93497158/daf610b7-f2bf-4466-87
 - 좀비서바이벌 간략하게 책내용 요약하기
   - 컴포넌트가 어떤역활을 하는지 핵심적으로 1줄정도 표기
 - 스케쥴: 2/6, 2/20에 미팅 (10:30)
+
+#### 좀비 서바이벌
+
+https://github.com/sunbang123/sunha_report/assets/93497158/abbb95ca-3d76-42e5-a3cb-910cd266b2f8
+
+> 플레이어 HP 슬라이더
+> AI 좀비 생성
