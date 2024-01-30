@@ -40,7 +40,7 @@
 
 ### 2024‐01‐13
 
-#### 유니런 게임 만들기 시작
+#### 유니런 제작 시작!
 
 > 플레이
 
@@ -54,18 +54,22 @@
 4. 마우스 누르는 시간으로 점프 높이 조정.
 5. Run, Die 애니메이션 적용
 
+#### 유니런 제작 과정
+
 https://github.com/sunbang123/sunha_report/assets/93497158/f902e93f-e38d-44b4-b37b-89b82fa7dfd8
 
 > 흘러가는 배경, 캐릭터 애니메이션 구현
 
-+)
+#### 픽셀 UI 제작
 
 ![theodore](https://github.com/sunbang123/sunha_report/assets/93497158/fd169fe7-4d75-42a4-9cc9-d9e9c019da9d)
 
 > 픽셀 그래픽 제작 연습
 
 ### 2024‐01‐15
-- Blender 3D 오브젝트 제작 연습
+
+#### Blender 3D 오브젝트 제작 연습
+
 <img width="357" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/382205f5-70f4-438c-baed-78df67f7851f">
 
 - 게임 홍보 웹페이지 참고 사이트 https://smashlegends.com/ko/smashlegends/
