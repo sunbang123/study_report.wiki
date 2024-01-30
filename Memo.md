@@ -8,6 +8,7 @@
 - 애니메이터
 - GetComponent vs GetComponents
 - 시간의 흐름 기준
+- null 검사
 
 * * *
 
