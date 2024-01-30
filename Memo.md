@@ -9,6 +9,7 @@
 - GetComponent vs GetComponents
 - 시간의 흐름 기준
 - null 검사
+- 레이어마스크 코드
 
 * * *
 
