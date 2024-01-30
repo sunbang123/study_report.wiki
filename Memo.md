@@ -6,6 +6,7 @@
 - base
 - navMeshAgent
 - 애니메이터
+- GetComponent vs GetComponents
 
 * * *
 
