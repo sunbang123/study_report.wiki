@@ -1,5 +1,6 @@
 ### 2024‐01‐10
-- 유니티 닷지게임 완성!
+
+#### 유니티 닷지게임 완성!
 
 <img width="600" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/a19145d1-5fd3-4689-ad24-386a3f3784a6">
 <br />
