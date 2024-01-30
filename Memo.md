@@ -4,6 +4,7 @@
 - while 무한루프문 yield return new WaitForSeconds(0.25f);
 - 파티클효과
 - base
+- navMeshAgent
 
 * * *
 
