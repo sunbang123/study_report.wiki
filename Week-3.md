@@ -30,7 +30,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/27d728b4-c99e-47f6-bd
 
 > Dodge UI prototype
 
-#### 창작게임
+#### 2D 창작게임
 
 https://github.com/sunbang123/sunha_report/assets/93497158/daf610b7-f2bf-4466-8737-df9030c86e10
 
