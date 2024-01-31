@@ -3,10 +3,10 @@
 ### 24-01-31
 - while 무한루프문 yield return new WaitForSeconds(0.25f);
 - 파티클효과
-- base
+- base : 오버라이딩한 메서드 실행
 - navMeshAgent
 - 애니메이터
-- GetComponent vs GetComponents
+- GetComponents : 컴포넌트를 2개 이상 불러오는거
 - 시간의 흐름 기준
 - null 검사
 - 레이어마스크 코드
