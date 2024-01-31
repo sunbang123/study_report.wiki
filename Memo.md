@@ -10,7 +10,11 @@
 - 시간의 흐름 기준
 - null 검사
 - 레이어마스크 코드
-
+- 스크립터블 오브젝트
+- 서버 종류
+* 전용 서버(Dedicated Server)
+* 리슨 서버(Listen Server)
+* P2P(Peer-to-Peer)
 * * *
 
 ### 자동구현 프로퍼티 C#
