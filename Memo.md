@@ -6,7 +6,7 @@
 - base : 오버라이딩한 메서드 실행
 - navMeshAgent
 - 애니메이터
-- GetComponents : 컴포넌트를 2개 이상 불러오는거
+- GetComponents : 컴포넌트를 2개 이상 불러옴. 배열로 반환함
 - 시간의 흐름 기준
 - null 검사
 - 레이어마스크 코드
