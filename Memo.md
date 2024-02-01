@@ -1,3 +1,11 @@
+# Photon
+
+- 서버 종류
+
+> 전용 서버(Dedicated Server)<br>
+> 리슨 서버(Listen Server)<br>
+> P2P(Peer-to-Peer)
+
 # Zombie
 
 - 레이캐스트: 보이지 않는 광선을 쏘고 다른 콜라이더와 충돌하는지 검사. 충돌 정보(오브젝트, 위치, 표면 방향)를 생성
@@ -14,10 +22,6 @@
 - null 검사
 - 레이어마스크 코드
 - 스크립터블 오브젝트
-- 서버 종류
-> 전용 서버(Dedicated Server)<br>
-> 리슨 서버(Listen Server)<br>
-> P2P(Peer-to-Peer)
 * * *
 
 ### 자동구현 프로퍼티 C#
