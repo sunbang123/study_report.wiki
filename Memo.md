@@ -36,6 +36,8 @@
 - 스크립터블 오브젝트
 * * *
 
+# Unity C#
+
 ### 자동구현 프로퍼티 C#
 
 ```
@@ -50,6 +52,14 @@ public float move {
 
 private float m_move;
 ```
+
+### 속성
+
+- 함수 위에 적는 대괄호는 주로 특정한 속성(Attribute)을 나타냄.
+- 속성의 매개변수가 이름으로 들어감.
+- [SerializeField] : 해당 변수가 Inspector 창에서 편집 가능하도록 해주는 속성
+- [Header("Custom Section")] : Inspector 창에서 변수들을 그룹화하고 제목을 지정
+- [Range(1, 10)] : 해당 변수(myFloat)가 특정 범위 안의 값으로 설정될 수 있도록 함
 
 * * *
 
