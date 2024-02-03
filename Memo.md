@@ -8,8 +8,11 @@
 
 ### 네트워크 구현
 
-- Photon View 컴포넌트
-  - Photon Transform View
+- remote 전달
+- Photon View 컴포넌트 : Player 게임 오브젝트가 네트워크 상에서 식별되게 함. 로컬-리모트 동기화
+  - Photon Transform View: 로컬 Player 위치와 회전을 리모트 Player의 transform 컴포넌트에 동기화. Photon View 없이는 동작 불가능
+  - Photon Animator View: 위와 같이 애니메이터 컴포넌트를 동기화. Photon View 없이는 동작 불가능
+  - Camera Setup : 자신의 게임 오브젝트가 로컬 오브젝트면 시네머신 카메라가 자신을 추적하게 함.
 
 * * *
 
