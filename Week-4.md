@@ -44,4 +44,5 @@ https://github.com/sunbang123/sunha_report/assets/93497158/3bcde5e6-6095-449f-8f
 - 변경사항: 체력바 추가. Bullet을 맞았을때 Slider value 값이 줄어듦.
   - 가운데 맞았을때 (-35), 측면에 맞았을때 (-10) 전체 체력 100
   - 체력이 0이 되면 게임 오버
-  - 맞으면 Scale이 줄어들고 Player 색상이 잠깐 빨간색으로 변함. 애니메이션
+  - 맞으면 Scale이 줄어들고 Player 색상이 잠깐 빨간색으로 변함.
+  - Critical Hit(가운데 맞았을때)는 애니메이션 2번 발동
