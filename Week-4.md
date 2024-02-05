@@ -39,7 +39,9 @@ https://github.com/sunbang123/sunha_report/assets/93497158/c9b18410-d666-4714-87
 
 #### Dodge 응용
 
+https://github.com/sunbang123/sunha_report/assets/93497158/3bcde5e6-6095-449f-8fc0-b54240002523
+
 - 변경사항: 체력바 추가. Bullet을 맞았을때 Slider value 값이 줄어듦.
-  - 가운데 맞았을때 (-25), 측면에 맞았을때 (-10) 전체 체력 100
+  - 가운데 맞았을때 (-35), 측면에 맞았을때 (-10) 전체 체력 100
   - 체력이 0이 되면 게임 오버
   - 맞으면 Scale이 줄어들고 Player 색상이 잠깐 빨간색으로 변함. 애니메이션
