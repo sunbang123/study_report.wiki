@@ -29,3 +29,9 @@ https://github.com/sunbang123/sunha_report/assets/93497158/c9b18410-d666-4714-87
 > 네트워크 게임 월드 구현
 >
 > [참고 설명](/sunbang123/sunha_report/wiki/Memo#Photon)
+
+### 24-02-05
+
+- 창작 게임 제작 시작
+- 이름: Physical Battle
+- 규칙: 상대방의 Skill을 피하면서 HP를 전부 줄어들게 하면 승리!
