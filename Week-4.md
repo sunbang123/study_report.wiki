@@ -5,20 +5,20 @@
 https://github.com/sunbang123/sunha_report/assets/93497158/2db34ab9-9b38-4e66-be71-52859cdbfc06
 
 > 플레이어를 공격하게 설정
-
-> NavMesh로 좀비의 이동경로를 만듦.
+>
+> **NavMesh** 로 좀비의 이동경로를 만듦. [참고 메모](/sunbang123/sunha_report/wiki/Memo#zombie)
 
 #### Zombie Survival 완성!
 
 https://github.com/sunbang123/sunha_report/assets/93497158/55b132a8-0252-4552-a692-f0346c563552
 
 > Zombie, Item이 스폰됨.
-
+>
 > 필터, 배경음악 추가
 
 ### 24-02-01
 
-- Photon Network 공부
+- Photon Network 공부 [참고 정리](/sunbang123/sunha_report/wiki/Memo#Photon)
 
 ### 24-02-03
 
@@ -27,3 +27,5 @@ https://github.com/sunbang123/sunha_report/assets/93497158/55b132a8-0252-4552-a6
 https://github.com/sunbang123/sunha_report/assets/93497158/c9b18410-d666-4714-877c-f0dd8a4bfdc2
 
 > 네트워크 게임 월드 구현
+>
+> [참고 설명](/sunbang123/sunha_report/wiki/Memo#Photon)
