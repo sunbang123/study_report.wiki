@@ -18,9 +18,12 @@ https://github.com/sunbang123/sunha_report/assets/93497158/55b132a8-0252-4552-a6
 
 ### 24-02-01
 
-- LobbyScene 공부
+- Photon Network 공부
 
 ### 24-02-03
 
 - Zombie Survival 멀티플레이 완성!
+
+https://github.com/sunbang123/sunha_report/assets/93497158/c9b18410-d666-4714-877c-f0dd8a4bfdc2
+
 > 네트워크 게임 월드 구현
