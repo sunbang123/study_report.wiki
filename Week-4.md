@@ -46,3 +46,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/3bcde5e6-6095-449f-8f
   - 체력이 0이 되면 게임 오버
   - 맞으면 Scale이 줄어들고 Player 색상이 잠깐 빨간색으로 변함.
   - Critical Hit(가운데 맞았을때)는 애니메이션 2번 발동
+
+### 24-02-06
+
+- Ball Maker 디커플링 스크립트 구상하기
