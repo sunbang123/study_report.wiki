@@ -49,6 +49,14 @@
 - 스크립터블 오브젝트
 * * *
 
+# Unity Manager Scripts
+
+- GameManager
+
+- UIManager
+  - HUD Canvas
+
+
 # Unity C#
 
 ### 자동구현 프로퍼티 C#
