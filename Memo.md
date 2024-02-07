@@ -52,7 +52,7 @@
 ### GameManager
 
 ### UIManager
-  - HUD Canvas
+  - HUD Canvas: 게임의 화면 상단에 표시되는 헤드업 디스플레이(HUD) 요소를 관리하는 빈 오브젝트. 플레이어의 상태, 점수, 아이템, 생명 등과 같은 게임 정보를 표시
 
 
 # Unity C#
