@@ -29,7 +29,6 @@
 
 - 에셋의 사용 여부와 상관없이 항상 메모리에 해당 에셋을 로드함. 실시간으로 에셋을 가져와 씀. 메모리 때문에 사용하지 않는것을 권장.
 
-* * *
 
 # Zombie
 
@@ -47,13 +46,12 @@
 - null 검사
 - 레이어마스크 코드
 - 스크립터블 오브젝트
-* * *
 
 # Unity Manager Scripts
 
-- GameManager
+### GameManager
 
-- UIManager
+### UIManager
   - HUD Canvas
 
 
@@ -82,7 +80,6 @@ private float m_move;
 - [Header("Custom Section")] : Inspector 창에서 변수들을 그룹화하고 제목을 지정
 - [Range(1, 10)] : 해당 변수(myFloat)가 특정 범위 안의 값으로 설정될 수 있도록 함
 
-* * *
 
 # blender
 
