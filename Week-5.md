@@ -16,5 +16,5 @@ https://github.com/sunbang123/sunha_report/assets/93497158/a3714eb9-cbbd-4379-91
 
 https://github.com/sunbang123/sunha_report/assets/93497158/c118ad21-904b-4d73-afcc-e7ff020deb61
 
-> Ball Calculator -> 공 사라지고 합쳐지는 로직 구현\n
+> Ball Calculator -> 공 사라지고 합쳐지는 로직 구현</br>
 > Score -> 전광판에 다음 생성될 공 안내해주는 로직 구현
