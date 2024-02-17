@@ -10,4 +10,4 @@
 
 - [Week 4](/sunbang123/sunha_report/wiki/Week-4)
 
-- [Week 5](/sunbang123/sunha_report/wiki/Week-5)
+- [Week 5,6](/sunbang123/sunha_report/wiki/Week-5,6)
