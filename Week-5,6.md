@@ -18,3 +18,11 @@ https://github.com/sunbang123/sunha_report/assets/93497158/c118ad21-904b-4d73-af
 #### Ball Maker
 
 - UI sprite 추가, 배경색상 변경
+
+### 24-02-18
+
+#### Blender
+
+![untitled](https://github.com/sunbang123/sunha_report/assets/93497158/cbef9f9e-af9f-4954-b471-bfc1ddd13402)
+
+- 토끼 material 지정, 렌더링 완료
