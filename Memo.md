@@ -100,3 +100,8 @@ https://github.com/sunbang123/sunha_report/assets/93497158/b0a886ff-0d66-4c4f-ae
 https://github.com/sunbang123/sunha_report/assets/93497158/ac404c3a-0ee3-43ca-8217-12e7bf7baf27
 
 - ctrl + A -> scale : 모든 scale을 1:1로 바꿔준다! 에러가 안나게 함.
+
+<img width="224" alt="image" src="https://github.com/sunbang123/sunha_report/assets/93497158/d2b03eb2-9861-4375-ab0f-dd5af5163ee3">
+
+- set origin -> origin to 3D cursor: origin(주황점) 위치를 3D커서 원 안에 둠
+- Shift로 물체를 선택한 뒤 ctrl + p set parent to object를 하면 마지막에 선택한 물체를 부모로 다른 물체들이 연결됨
