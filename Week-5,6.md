@@ -28,7 +28,7 @@ https://github.com/sunbang123/sunha_report/assets/93497158/c118ad21-904b-4d73-af
 - 토끼 material 지정, 렌더링 완료
 - [참고 메모](/sunbang123/sunha_report/wiki/Memo#blender)
 
-### 24-02-18
+### 24-02-21
 
 #### Ball Maker
 
