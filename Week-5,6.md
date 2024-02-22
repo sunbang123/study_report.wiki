@@ -36,3 +36,9 @@ https://github.com/sunbang123/sunha_report/assets/93497158/9e3a3408-b09c-4ac3-bd
 
 - Rigidbody Mass(질량), GravityScale(중력)을 각각 제공해서 부드러운 움직임 구현함.
 - Score는 위에서 공이 생성될때마다 혹은 공이 합쳐져 새로운 공이 생성될때마다 단계별로 점수 추가함.
+
+https://github.com/sunbang123/sunha_report/assets/93497158/ce0dfc23-b9f3-4b19-8cc9-9fe79adf6412
+
+#### Dodge 모바일
+
+- 조이스틱 추가.
