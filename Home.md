@@ -15,5 +15,3 @@
 - [Week 7](/sunbang123/sunha_report/wiki/Week-7)
 
 ## 3월
-
-- [Week 8](/sunbang123/sunha_report/wiki/Week-8)
