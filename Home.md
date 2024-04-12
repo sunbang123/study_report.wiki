@@ -14,10 +14,10 @@
 
 - [Week 5,6](/sunbang123/sunha_report/wiki/Week-5,6)
 
-- [SW설계원칙과 패턴](/sunbang123/sunha_report/wiki/SW설계원칙과-패턴)
+- [Week 7](/sunbang123/sunha_report/wiki/Week-7)
 
 * * *
 
 # 2024-1학기
 
-- [Week 8](/sunbang123/sunha_report/wiki/Week-8)
+- [SW설계원칙과 패턴](/sunbang123/sunha_report/wiki/SW설계원칙과-패턴)
