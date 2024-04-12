@@ -14,7 +14,7 @@
 
 - [Week 5,6](/sunbang123/sunha_report/wiki/Week-5,6)
 
-- [Week 7](/sunbang123/sunha_report/wiki/Week-7)
+- [SW설계원칙과 패턴](/sunbang123/sunha_report/wiki/SW설계원칙과-패턴)
 
 * * *
 
