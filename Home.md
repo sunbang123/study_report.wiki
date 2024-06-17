@@ -63,3 +63,18 @@ max(s)
 sum(x)
 for loop
 <. <= > >= = !=
+
+
+
+
+- 리스트 메소드
+
+append(x:object): None   원소 x를 리스트 끝에 추가
+count(x:object): int      리스트 내에서 원소 x의 개수를 반환
+extend(l:list): None      리스트 1의 모든 원소를 리스트에 추가한다
+index(x:object):int       리스트에서 원소 x가 첫번째로 나온 위치의 인덱스를 반환
+insert(index: int, x:object):None   원소 x를 지정된 인덱스에 삽입한다. 리스트의 첫번째 원소는 인덱스 0이니까 유의~~~
+pop(i): object             지정된 위치의 원소를 제거하고 그 원소를 반환한다 매개변수 i는 옵션. i지정안하면 마지막 원소를 제거~~
+remove(x:object):None    리스트에서 원소 x를 제거한다 원소 x가 2개이상 있다면 첫번째로 나오는 원소 x를 제거한다
+reverse():None 리스트 내의 원소들을 역순으로 만든다
+sort():None 리스트 내의 원소들을 오름차순으로 정렬한다.
