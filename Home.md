@@ -32,6 +32,26 @@
 
 # 2024-2학기
 
+#### C# 프로그래밍
+
+- [기초](https://velog.io/@sunbang123/C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-1)
+
+- [완벽 가이드](https://sunbang123.github.io/c-programming-guide/)
+
+#### 컴퓨터구조론
+
+- [Basic computer organization & design](https://sunbang123.github.io/basic-computer-organization-design/)
+
+- [Mano Machine](https://sunbang123.github.io/mano-machine-concepts/)
+
+#### 디지털 영상처리
+
+- [matlab imshow](https://sunbang123.github.io/the-imshow-function-of-degital-image-processing/)
+
+- [DFT Convolution](https://sunbang123.github.io/dft-convolution/)
+
 * * *
 
 # 2024 겨울방학 스터디
+
+
