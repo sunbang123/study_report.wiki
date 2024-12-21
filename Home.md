@@ -18,6 +18,12 @@
 
 * * *
 
+# 2024 겨울방학 스터디
+
+- 
+
+* * *
+
 # 2024-1학기
 
 - [SW설계원칙과 패턴](/sunbang123/sunha_report/wiki/SW설계원칙과-패턴)
@@ -49,9 +55,3 @@
 - [matlab imshow](https://sunbang123.github.io/the-imshow-function-of-degital-image-processing/)
 
 - [DFT Convolution](https://sunbang123.github.io/dft-convolution/)
-
-* * *
-
-# 2024 겨울방학 스터디
-
-
