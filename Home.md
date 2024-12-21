@@ -20,7 +20,9 @@
 
 # 2024 겨울방학 스터디
 
-- 
+## 12월
+
+- [Week 1](https://github.com/sunbang123/sunha_report/wiki/Week-1-%E2%80%90-2024)
 
 * * *
 
