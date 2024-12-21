@@ -25,3 +25,13 @@
 - [AndriodProgramming](https://github.com/sunbang123/sunha_report/wiki/AndriodProgramming)
 
 - [고급웹프로그래밍](https://github.com/sunbang123/sunha_report/wiki/고급웹프로그래밍)
+
+- [Python](https://github.com/sunbang123/sunha_report/wiki/Python)
+
+* * *
+
+# 2024-2학기
+
+* * *
+
+# 2024 겨울방학 스터디
