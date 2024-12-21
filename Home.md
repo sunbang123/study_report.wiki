@@ -18,16 +18,6 @@
 
 * * *
 
-# 2024 겨울방학 스터디
-
-## 12월
-
-- [계획표](https://github.com/sunbang123/sunha_report/wiki/2024-%EA%B2%A8%EC%9A%B8%EB%B0%A9%ED%95%99-Plan)
-
-- [Week 1](https://github.com/sunbang123/sunha_report/wiki/Week-1-%E2%80%90-2024)
-
-* * *
-
 # 2024-1학기
 
 - [SW설계원칙과 패턴](/sunbang123/sunha_report/wiki/SW설계원칙과-패턴)
