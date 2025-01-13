@@ -20,8 +20,8 @@
 
 # 3학년 겨울방학
 
-- [Week 1](https://github.com/sunbang123/sunha_report/wiki/Week-1-%E2%80%90-2024)
+- [Week 1](/sunbang123/sunha_report/wiki/[3grade]Week-1)
 
-- [Week 2](https://github.com/sunbang123/sunha_report/wiki/Week-2-%E2%80%90-2024)
+- [Week 2](/sunbang123/sunha_report/wiki/[3grade]Week-2)
 
-- [Week 3](https://github.com/sunbang123/sunha_report/wiki/Week-3-%E2%80%90-2024)
+- [Week 3](/sunbang123/sunha_report/wiki/[3grade]Week-3)
