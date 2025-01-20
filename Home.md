@@ -1,6 +1,6 @@
 # 2학년 겨울방학 스터디
 
-## 1월
+#### 1월
 
 - [Week 1](/sunbang123/sunha_report/wiki/Week-1)
 
@@ -8,7 +8,7 @@
 
 - [Week 3](/sunbang123/sunha_report/wiki/Week-3)
 
-## 2월
+#### 2월
 
 - [Week 4](/sunbang123/sunha_report/wiki/Week-4)
 
