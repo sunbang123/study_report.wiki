@@ -30,4 +30,4 @@
 
 - [Week 5](/sunbang123/sunha_report/wiki/[3grade]Week-5)
 
-- [Week 5](/sunbang123/sunha_report/wiki/[3grade]Week-6)
+- [Week 6](/sunbang123/sunha_report/wiki/[3grade]Week-6)
