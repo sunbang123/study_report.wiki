@@ -29,3 +29,5 @@
 - [Week 4](/sunbang123/sunha_report/wiki/[3grade]Week-4)
 
 - [Week 5](/sunbang123/sunha_report/wiki/[3grade]Week-5)
+
+- [Week 5](/sunbang123/sunha_report/wiki/[3grade]Week-6)
