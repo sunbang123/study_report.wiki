@@ -8,9 +8,11 @@
 
 # Blender
 
+- Cozy Living Room
+
 <img width="533" alt="image" src="https://github.com/user-attachments/assets/e400a850-d7b8-44f4-a4c4-7f3e11c00b7a" />
 
-- [참고강의](https://www.inflearn.com/course/%EB%B8%94%EB%A0%8C%EB%8D%94-%EB%A6%AC%EB%B9%99%EB%A3%B8-%EB%AA%A8%EC%85%98%EA%B7%B8%EB%9E%98%ED%94%BD)
+> [참고강의](https://www.inflearn.com/course/%EB%B8%94%EB%A0%8C%EB%8D%94-%EB%A6%AC%EB%B9%99%EB%A3%B8-%EB%AA%A8%EC%85%98%EA%B7%B8%EB%9E%98%ED%94%BD)
 
 * * *
 
