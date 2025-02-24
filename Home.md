@@ -20,11 +20,13 @@
 
 # 3학년 겨울방학
 
-#### 1월
+#### 12월
 
 - [Week 1](/sunbang123/sunha_report/wiki/[3grade]Week-1)
 
 - [Week 2](/sunbang123/sunha_report/wiki/[3grade]Week-2)
+
+#### 1월
 
 - [Week 3](/sunbang123/sunha_report/wiki/[3grade]Week-3)
 
@@ -37,3 +39,5 @@
 #### 2월
 
 - [Week 7](/sunbang123/sunha_report/wiki/[3grade]Week-7)
+
+- [Week 8](/sunbang123/sunha_report/wiki/[3grade]Week-8)
