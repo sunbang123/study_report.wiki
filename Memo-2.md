@@ -1,20 +1,21 @@
-2025-03-01T18:17:51.068+09:00  INFO 13728 --- [           main] s.a.spring_crud.SpringCrudApplication    : Starting SpringCrudApplication using Java 23.0.2 with PID 13728 (C:\Users\user\Documents\GitHub\Spring_Crud\target\classes started by user in C:\Users\user\Documents\GitHub\Spring_Crud)
-2025-03-01T18:17:51.069+09:00  INFO 13728 --- [           main] s.a.spring_crud.SpringCrudApplication    : No active profile set, falling back to 1 default profile: "default"
-2025-03-01T18:17:51.381+09:00  INFO 13728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-03-01T18:17:51.390+09:00  INFO 13728 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
-2025-03-01T18:17:51.614+09:00  INFO 13728 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-03-01T18:17:51.621+09:00  INFO 13728 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-03-01T18:17:51.621+09:00  INFO 13728 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
-2025-03-01T18:17:51.647+09:00  INFO 13728 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-03-01T18:17:51.647+09:00  INFO 13728 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 550 ms
-2025-03-01T18:17:51.710+09:00  INFO 13728 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-03-01T18:17:51.729+09:00  INFO 13728 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.8.Final
-2025-03-01T18:17:51.744+09:00  INFO 13728 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-03-01T18:17:51.873+09:00  INFO 13728 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-03-01T18:17:51.887+09:00  INFO 13728 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-03-01T18:17:53.203+09:00  WARN 13728 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1045, SQLState: 28000
-2025-03-01T18:17:53.204+09:00 ERROR 13728 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Access denied for user 'root'@'localhost' (using password: NO)
-2025-03-01T18:17:53.204+09:00  WARN 13728 --- [           main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
+
+2025-03-01T18:24:54.597+09:00  INFO 3180 --- [           main] s.a.spring_crud.SpringCrudApplication    : Starting SpringCrudApplication using Java 23.0.2 with PID 3180 (C:\Users\user\Documents\GitHub\Spring_Crud\target\classes started by user in C:\Users\user\Documents\GitHub\Spring_Crud)
+2025-03-01T18:24:54.598+09:00  INFO 3180 --- [           main] s.a.spring_crud.SpringCrudApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-03-01T18:24:54.876+09:00  INFO 3180 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-01T18:24:54.886+09:00  INFO 3180 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2025-03-01T18:24:55.103+09:00  INFO 3180 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-03-01T18:24:55.110+09:00  INFO 3180 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-03-01T18:24:55.110+09:00  INFO 3180 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-03-01T18:24:55.133+09:00  INFO 3180 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-03-01T18:24:55.133+09:00  INFO 3180 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 509 ms
+2025-03-01T18:24:55.200+09:00  INFO 3180 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-01T18:24:55.221+09:00  INFO 3180 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.8.Final
+2025-03-01T18:24:55.234+09:00  INFO 3180 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-03-01T18:24:55.357+09:00  INFO 3180 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-03-01T18:24:55.371+09:00  INFO 3180 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-03-01T18:24:56.690+09:00  WARN 3180 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1045, SQLState: 28000
+2025-03-01T18:24:56.690+09:00 ERROR 3180 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Access denied for user 'root'@'localhost' (using password: NO)
+2025-03-01T18:24:56.692+09:00  WARN 3180 --- [           main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
 
 org.hibernate.exception.GenericJDBCException: unable to obtain isolated JDBC connection [Access denied for user 'root'@'localhost' (using password: NO)] [n/a]
 	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:63) ~[hibernate-core-6.6.8.Final.jar:6.6.8.Final]
@@ -75,13 +76,13 @@ Caused by: java.sql.SQLException: Access denied for user 'root'@'localhost' (usi
 	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.6.8.Final.jar:6.6.8.Final]
 	... 35 common frames omitted
 
-2025-03-01T18:17:53.206+09:00 ERROR 13728 --- [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-2025-03-01T18:17:53.207+09:00  WARN 13728 --- [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-2025-03-01T18:17:53.208+09:00  INFO 13728 --- [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
-2025-03-01T18:17:53.214+09:00  INFO 13728 --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+2025-03-01T18:24:56.699+09:00 ERROR 3180 --- [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2025-03-01T18:24:56.700+09:00  WARN 3180 --- [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2025-03-01T18:24:56.703+09:00  INFO 3180 --- [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-03-01T18:24:56.709+09:00  INFO 3180 --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
 
 Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2025-03-01T18:17:53.221+09:00 ERROR 13728 --- [           main] o.s.boot.SpringApplication               : Application run failed
+2025-03-01T18:24:56.716+09:00 ERROR 3180 --- [           main] o.s.boot.SpringApplication               : Application run failed
 
 org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
 	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1812) ~[spring-beans-6.2.3.jar:6.2.3]
@@ -128,4 +129,3 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.6.8.Final.jar:6.6.8.Final]
 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.6.8.Final.jar:6.6.8.Final]
 	... 30 common frames omitted
-
