@@ -7,6 +7,9 @@ Hibernate:
         (?, ?, ?)
 
 
+<img width="230" alt="image" src="https://github.com/user-attachments/assets/4cee0882-a6af-4c52-8286-2394645bbc97" />
+
+<img width="271" alt="image" src="https://github.com/user-attachments/assets/511b13df-cab5-4336-a213-e857562a324a" />
 
 
 
