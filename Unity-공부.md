@@ -2,7 +2,7 @@
 
 <details>
 
-<summary></summary>
+<summary>자세히보기</summary>
 
 Unity의 내장 벡터란, Unity의 `Vector3` 구조체에 자주 사용되는 방향을 표현한 미리 정의한 상수들입니다.
 
