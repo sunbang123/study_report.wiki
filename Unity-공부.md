@@ -1,5 +1,9 @@
 ## Unity 내장 벡터
 
+<details>
+
+<summary></summary>
+
 Unity의 내장 벡터란, Unity의 `Vector3` 구조체에 자주 사용되는 방향을 표현한 미리 정의한 상수들입니다.
 
 ### 기본 방향 벡터
@@ -85,3 +89,4 @@ if (sqrDist < 100f) // 거리가 10 이하인지 체크
 Vector3 direction = (target.position - transform.position).normalized;
 ```
 
+</details>
