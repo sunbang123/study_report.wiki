@@ -1,5 +1,8 @@
 # 2학년 겨울방학 스터디
 
+<details>
+<summary>자세히보기</summary>
+
 #### 1월
 
 - [Week 1](/sunbang123/sunha_report/wiki/Week-1)
@@ -16,9 +19,15 @@
 
 - [Week 7](/sunbang123/sunha_report/wiki/Week-7)
 
+
+</details>
+
 * * *
 
 # 3학년 겨울방학
+
+<details>
+<summary>자세히보기</summary>
 
 #### 12월
 
@@ -40,3 +49,4 @@
 
 - [Week 7](/sunbang123/sunha_report/wiki/[3grade]Week-7)
 
+</details>
