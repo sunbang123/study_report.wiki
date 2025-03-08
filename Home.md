@@ -40,4 +40,3 @@
 
 - [Week 7](/sunbang123/sunha_report/wiki/[3grade]Week-7)
 
-- [Week 8](/sunbang123/sunha_report/wiki/[3grade]Week-8)
