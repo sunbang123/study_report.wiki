@@ -2,6 +2,6 @@
 
 <h1>🗓️Calender</h1>
   <ul>
-     <li><a href="/sunbang123/sunha_report/wiki/정보처리기사"></a></li>
+     <li><a href="/sunbang123/sunha_report/wiki/정보처리기사">정보처리기사</a></li>
      <li></li>
   </ul>
