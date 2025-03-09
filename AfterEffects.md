@@ -18,3 +18,4 @@ https://github.com/user-attachments/assets/1a061e44-3438-45c4-87f1-bffd07320970
 
 <img src="https://github.com/user-attachments/assets/f7dcd9e7-2368-4a66-b592-8a4b886bd7d6" width="400px">
 
+> [어도비 싸게 구입하는법](https://hyung1.tistory.com/43)
