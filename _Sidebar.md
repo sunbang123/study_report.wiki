@@ -6,6 +6,7 @@
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/AfterEffects">After Effects</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/GameTheory">게임이론</a></li>
   </ul>
 
 <h1>🗓️2학년 겨울방학</h1>
