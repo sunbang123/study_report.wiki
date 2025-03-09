@@ -1,4 +1,5 @@
 <details>
+
 <summary>게임산업의 이해</summary>
 
 ### 게임산업의 이해 - 개발업체
@@ -134,3 +135,5 @@
 </details>
 
 숙제: 9가지 장르중에 최고의 게임을 자기만의 기준으로 선정해서 써봐라. 드라이브 폴더에 숙제올리기!
+
+[인력구성표-김선영.xlsx](https://github.com/user-attachments/files/19148572/-.xlsx)
