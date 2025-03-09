@@ -5,6 +5,7 @@
      <li><a href="/sunbang123/sunha_report/wiki/정보처리기사">정보처리기사</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/AfterEffects">After Effects</a></li>
   </ul>
 
 <h1>🗓️2학년 겨울방학</h1>
