@@ -7,7 +7,7 @@
      <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/AfterEffects">After Effects</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/GameTheory">게임이론</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/Economy"></a>경제분석</li>
+     <li><a href="/sunbang123/Study_Report/wiki/Economy">경제분석</a></li>
 
   </ul>
 
