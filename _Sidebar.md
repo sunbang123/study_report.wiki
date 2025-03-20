@@ -9,6 +9,7 @@
      <li><a href="/sunbang123/Study_Report/wiki/GameTheory">게임이론</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/GameTheory2">게임이론2</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Economy">경제분석</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/configuration_management">형상관리</a></li>
 
   </ul>
 
