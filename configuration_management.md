@@ -29,3 +29,5 @@ Get-ChildItem -Recurse | Sort-Object Length -Descending | Select-Object FullName
 - 57246208 바이트 (약 54.6MB): burst-llvm-18.dll
 
 - 53156352 바이트 (약 50.7MB): burst-llvm-18-arm64.dll
+
+> 총합은 약 444.41MB
