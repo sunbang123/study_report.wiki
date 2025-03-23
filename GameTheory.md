@@ -1,6 +1,6 @@
 <details>
 
-<summary>게임산업의 이해</summary>
+<summary><h3>게임산업의 이해</h3></summary>
 
 ### 게임산업의 이해 - 개발업체
 
