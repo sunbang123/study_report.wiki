@@ -92,6 +92,12 @@
 - 해당 게임에서 업데이트 될 다음 콘텐츠를 예상
 - 이유를 정리한 보고서를 제작(최대한 완성도 있는 형태)
 
+<details>
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bb24a2e7-8d75-420d-b457-caaee39e0b77" />
+
+</details>
+
 * * *
 
 ### 정보와 자료의 차이
@@ -207,3 +213,6 @@
 
 ### 크리스토퍼 보글러의 영웅의 여정
 
+<details>
+<img width="614" alt="image" src="https://github.com/user-attachments/assets/2003bdb1-f48e-4755-bed8-504c1783b590" />
+</details>
