@@ -105,4 +105,4 @@
 
 </details>
 
-해결방법은? 다음주에... [여기로! ☺️](https://github.com/sunbang123/Study_Report/wiki/GameTheory3)
+해결방법은? [여기로! ☺️](https://github.com/sunbang123/Study_Report/wiki/GameTheory3)
