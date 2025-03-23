@@ -214,5 +214,5 @@
 ### 크리스토퍼 보글러의 영웅의 여정
 
 <details>
-<img width="614" alt="image" src="https://github.com/user-attachments/assets/2003bdb1-f48e-4755-bed8-504c1783b590" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2003bdb1-f48e-4755-bed8-504c1783b590" />
 </details>
