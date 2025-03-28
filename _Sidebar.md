@@ -7,7 +7,6 @@
      <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/AfterEffects">After Effects</a></li>
      <li><a href="/sunbang123/study_report/wiki/Game_Study">게임이론</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/Economy">경제분석</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/configuration_management">형상관리</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/git_collaboration">깃 협업</a></li>
 
