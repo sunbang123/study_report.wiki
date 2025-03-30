@@ -79,3 +79,7 @@
 - 심리적 차원: 도덕 기준 목표 기질
 
 > 용이 되지 못한 이무기 캐릭터...
+
+# TRPG
+
+- Table(Talk) Roll Playing Game
