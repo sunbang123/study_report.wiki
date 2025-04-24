@@ -1,6 +1,6 @@
 [머티리얼 에디터 사용법](https://dev.epicgames.com/documentation/ko-kr/unreal-engine/unreal-engine-material-editor-ui)
 
-![image](https://github.com/user-attachments/assets/53367d62-761a-425e-982f-ece9695cf646)
+![image](https://github.com/user-attachments/assets/4a8fdcfc-0081-4405-94ab-6aab1756e398)
 
 <details open><summary>250424memo</summary>
 image는 vector3
