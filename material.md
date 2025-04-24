@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/53367d62-761a-425e-982f-ece9695cf646)
 
-<details><summary>memo</summary>
+<details><summary>250424memo</summary>
 image는 vector3
 multiply로 곱하면
 0.45로 감마를 바꾸면?
