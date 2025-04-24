@@ -1,3 +1,8 @@
+숙제: reference fab에서 찾기
+[fab](https://www.fab.com/ko/?gad_source=1&gbraid=0AAAAAC1Xd4GmlOzbXAj4-R4kflUbTgNv9&gclid=CjwKCAjwwqfABhBcEiwAZJjC3kRQpAKfzfZQrDazY2MlZ-OlAs0XU16Q2Nu8JeK8I8y8Lk1H2gVIPRoCcT0QAvD_BwE)
+
+* * *
+
 [머티리얼 에디터 사용법](https://dev.epicgames.com/documentation/ko-kr/unreal-engine/unreal-engine-material-editor-ui)
 
 ![image](https://github.com/user-attachments/assets/4a8fdcfc-0081-4405-94ab-6aab1756e398)
