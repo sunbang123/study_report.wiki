@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/e30a2ea7-88e1-4d9d-b48e-99cfd4bc4427)
+
+<details open><summary>250417 memo</summary>
 unreal4 클래식 레이아웃
 F누르면 포커싱됨.
 
@@ -50,3 +54,4 @@ Math Material 표현식이라고함 노드쓴느걸.
 
 반도어 각도
 어테뉴에이션
+</details>
