@@ -2,6 +2,8 @@
 
 ![image](https://github.com/user-attachments/assets/4a8fdcfc-0081-4405-94ab-6aab1756e398)
 
+![image](https://github.com/user-attachments/assets/e3c90500-dcac-417e-9698-66246c884d98)
+
 <details open><summary>250424memo</summary>
 image는 vector3
 multiply로 곱하면
@@ -47,4 +49,36 @@ c키를 누르면 코멘트박스가 생김!
 그룹화하는거임.
 
 디폴트값을 누르면 색칠이됨.
+
+피직스 질량을 선택하면 중력이 적용됨
+피직스 시뮬레이트
+
+인터렉션이 되는것들이 피직스 시뮬레이터
+질량값
+
+VR을 통해서 언리얼엔진으로
+건물 조감도 내부 인테리어..
+라이팅!
+
+게임엔진이 영화 건축 문화 등... 범주가 넓어짐
+
+테크니컬 아티스트(Technical Artist)는
+게임 개발 직군의 한 파트
+
+네모난 상자의 전개도를 펴는 것 = UV
+
+textcoordinate
+
+타일링
+
+U = x
+V = y
+
+타일값 조정하는거임.
+
+타일값을 각각 매핑하는건 
+u값 y값을 Append 기능임.
+
+
+static switch param
 </details>
