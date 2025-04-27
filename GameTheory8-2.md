@@ -1,3 +1,19 @@
+## 레벨 컨셉 디자인 과제
+
+- 잘 알고있는 fps온라인 1종을 선정 해당 게임에 새로운 맵을 추가하기
+- 맵의 제작 의도, 목적, 기대효과
+- Top Down 형태의 구조도 스케치업을 활용한 더미앱
+- 비주얼요소(바닥 벽 오브젝트 등)
+- 게임 플레이에 대한 설명(목표 동선 접전지 전투형태 기타 특징)
+
+> 프로그래머 ppt에는 '맵이 이렇게 제작된 이유'를 기술하기.
+
+* * *
+
+![image](https://github.com/user-attachments/assets/73c717f4-b5a3-44f1-b4d3-9d65559e5ab8)
+![image](https://github.com/user-attachments/assets/f29152db-72c8-4cae-aa0d-639cb23f520e)
+![image](https://github.com/user-attachments/assets/0ee6aa1b-704c-4b2e-b3ec-f00c81460c8c)
+
 ## 게임 맵제작 ppt
 
 1. 기획의도
