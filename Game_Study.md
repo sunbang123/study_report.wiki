@@ -14,6 +14,10 @@
 
 - [게임 시나리오/캐릭터](/sunbang123/Study_Report/wiki/GameTheory4)
 
+### 5주차
+
+- [0406](/sunbang123/Study_Report/wiki/GameTheory5)
+
 ### ?
 
 - [레벨디자인](/sunbang123/Study_Report/wiki/leveldesign)
