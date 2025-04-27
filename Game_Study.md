@@ -20,7 +20,7 @@
 
 ### 6주차
 
-- [레벨디자인 이론](/sunbang123/Study_Report/wiki/leveldesigntheory)
+- [레벨디자인 이론](/sunbang123/Study_Report/wiki/GameTheory6)
 
 ### ?
 
