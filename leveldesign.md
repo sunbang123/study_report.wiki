@@ -1,9 +1,13 @@
 ## 창작 작품(레벨디자인)
 
-<details open><summary>좀비 연금술사와의 전투맵.</summary>
+<details open><summary>좀비 연금술사와의 전투맵</summary>
+
 ![image](https://github.com/user-attachments/assets/bd1b139b-8566-4686-a5f9-bb9699424b04)
+
 ![image](https://github.com/user-attachments/assets/b24b8916-7cc5-425a-8b66-a69211a79cc5)
+
 ![image](https://github.com/user-attachments/assets/96d9ab8d-a8d9-4222-9255-20446a5ba4ca)
+
 </details>
 
 ## 동선스케치
