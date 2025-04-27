@@ -29,3 +29,4 @@
 ### 8주차
 
 - [레벨디자인 - 동선관리](/sunbang123/Study_Report/wiki/GameTheory8)
+- [포폴](/sunbang123/Study_Report/wiki/GameTheory8-2)
