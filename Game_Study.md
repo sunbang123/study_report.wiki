@@ -22,6 +22,6 @@
 
 - [레벨디자인 이론](/sunbang123/Study_Report/wiki/GameTheory6)
 
-### ?
+### 8주차
 
-- [레벨디자인](/sunbang123/Study_Report/wiki/leveldesign)
+- [레벨디자인 - 동선관리](/sunbang123/Study_Report/wiki/GameTheory8)
