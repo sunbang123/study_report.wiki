@@ -16,7 +16,11 @@
 
 ### 5주차
 
-- [0406](/sunbang123/Study_Report/wiki/GameTheory5)
+- [세계관 구성](/sunbang123/Study_Report/wiki/GameTheory5)
+
+### 6주차
+
+- [레벨디자인 이론](/sunbang123/Study_Report/wiki/leveldesigntheory)
 
 ### ?
 
