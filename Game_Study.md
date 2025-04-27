@@ -22,6 +22,10 @@
 
 - [레벨디자인 이론](/sunbang123/Study_Report/wiki/GameTheory6)
 
+### 7주차
+
+(정보처리기사 시험)
+
 ### 8주차
 
 - [레벨디자인 - 동선관리](/sunbang123/Study_Report/wiki/GameTheory8)
