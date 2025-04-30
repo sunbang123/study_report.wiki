@@ -10,7 +10,7 @@
      <li><a href="/sunbang123/study_report/wiki/Game_Study">게임이론</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/configuration_management">형상관리</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/git_collaboration">깃 협업</a></li>
-
+     <li><a href="/sunbang123/Study_Report/wiki/CleanCode">Clean Code</a></li>
   </ul>
 
 <h1>🗓️2학년 겨울방학</h1>
