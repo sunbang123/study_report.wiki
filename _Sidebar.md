@@ -11,7 +11,9 @@
      <li><a href="/sunbang123/Study_Report/wiki/configuration_management">형상관리</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/git_collaboration">깃 협업</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/CleanCode">Clean Code</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/TroubleShooting">Trouble Shooting 문제해결</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/TroubleShooting">Trouble Shooting 문제해결</a
+></li>
+     <li><a href="/sunbang123/Study_Report/wiki/CleanCode">협업 스토리</a></li>
   </ul>
 
 <h1>🗓️2학년 겨울방학</h1>
