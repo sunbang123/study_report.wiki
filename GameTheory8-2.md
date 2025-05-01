@@ -1,5 +1,7 @@
 ## 레벨 컨셉 디자인 과제
 
+- [fps 레벨디자인](/sunbang123/study_report/wiki/fps_leveldesign)
+
 - 잘 알고있는 fps온라인 1종을 선정 해당 게임에 새로운 맵을 추가하기
 - 맵의 제작 의도, 목적, 기대효과
 - Top Down 형태의 구조도 스케치업을 활용한 더미앱
