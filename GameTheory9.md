@@ -25,3 +25,25 @@
 - 필수효과 음향전달
 - 카메라동작
 - 특수효과 메모
+
+* * *
+
+## 스토리보드 용어
+
+#### 샷 Shot
+
+- Close Up Shot
+- Up Shot
+- Full Shot
+- Long Shot
+- Extreme Long Shot
+
+#### 앵글 Angle
+
+- 피사체를 촬영하는각도
+- Eye Level
+- High Angle
+- Low Angle
+- Dutch Angle: 비스듬한 각도 긴장감을 줄 때
+- Follow Angle
+- Track Up / Back: 전진 후진
