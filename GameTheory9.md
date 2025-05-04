@@ -47,3 +47,21 @@
 - Dutch Angle: 비스듬한 각도 긴장감을 줄 때
 - Follow Angle
 - Track Up / Back: 전진 후진
+
+#### 카메라 워크
+
+- 카메라 움직임
+- Tilt: 수평
+- Pan: 수직
+- Zoom in / out
+- Dolly in / out
+- Pedestal / Truck
+
+#### 장면 전환
+
+- [참고영상](https://www.youtube.com/watch?v=ZrGuqjzG7Gw)
+- Fade In / Out
+- Over Expose: 하얗게 화면이 .. 회상
+- Double Exposure: 겹쳐서. 사라지지않음.
+- Over Lap: 사라지기전에 천천히 나타남
+- Wipe: 슥
