@@ -40,6 +40,8 @@
 
 #### 앵글 Angle
 
+<img src="https://github.com/user-attachments/assets/5826885b-697d-433a-bddb-6578127edf87" width="500px">
+
 - 피사체를 촬영하는각도
 - Eye Level
 - High Angle
