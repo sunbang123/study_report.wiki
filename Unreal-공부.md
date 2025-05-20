@@ -2,6 +2,8 @@
 
 - [unreal Editor Basic](/sunbang123/study_report/wiki/unrealEditorBasic)
 
+- [unreal virtual texturing & UV channels](/sunbang123/study_report/wiki/UnrealVirtualTexAndUVChannel)
+
 ### Material 공부
 
 - [material function](/sunbang123/study_report/wiki/material)
