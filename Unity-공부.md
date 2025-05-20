@@ -2,6 +2,8 @@
 
 - [사과게임](/sunbang123/study_report/wiki/applegame)
 
+- [팩맨](/sunbang123/study_report/wiki/PACMAN)
+
 ### Unity 공부
 
 - [내장벡터](/sunbang123/study_report/wiki/vector)
