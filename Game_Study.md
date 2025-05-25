@@ -1,3 +1,5 @@
+# 기초
+
 ### 1주차
 
 - [게임산업의 이해](/sunbang123/Study_Report/wiki/GameTheory)
@@ -34,3 +36,12 @@
 ### 9주차
 
 - [스토리보드](/sunbang123/Study_Report/wiki/GameTheory9)
+
+* * *
+
+# 심화
+
+### 1주차
+
+- [250511](/sunbang123/Study_Report/wiki/GameTheoryAdvanced1)
+ 
