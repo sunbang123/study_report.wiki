@@ -124,3 +124,14 @@
 
 - UI 흐름, 스토리보드, 세부 UI요소 기획, 사용성 평가
 - UI 개선 사항 제시
+
+[뻐끔뻐끔 역기획서](https://docs.google.com/presentation/d/16HBjsZQ-WU09RVrStxREv8sogS1SQJE2He6E9bUDyYQ/edit?usp=sharing)
+
+* * *
+
+### 과제 2
+
+- [게임모아](https://gamemoa.link/)
+> 2000년 이전으로 돌아가서 벨트스크롤 게임 한번 해바라 엔딩보시게
+
+- 던파 클로저스 엘소드 이런거 해바라
