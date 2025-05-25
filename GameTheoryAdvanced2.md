@@ -115,3 +115,12 @@
 - 라이트 박스, 아워글래스, 프로그레스바, 토스트팝업, 스플래시 스크린, 코치마크, 워크스루
 
 <img src="https://github.com/user-attachments/assets/f0ccf97f-4077-4e4c-b9bf-9818880445bd" width="150px">
+
+* * *
+
+### 과제
+
+게임 UI 역기획서
+
+- UI 흐름, 스토리보드, 세부 UI요소 기획, 사용성 평가
+- UI 개선 사항 제시
