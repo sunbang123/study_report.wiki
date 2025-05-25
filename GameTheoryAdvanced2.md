@@ -97,3 +97,18 @@
 - 비슷한 장르 플랫폼 참고
 - 플레이 흐름에 따른 분류
 - 머릿속으로만 생각하지 말고 직접 그려보라. ppt나 figma
+
+#### 세부 UI 기획 예시
+
+- 입출력되어야되는 정보는?
+- 정보를 어떻게 표현할것인가?
+
+<img src="https://github.com/user-attachments/assets/e968d54b-2696-420e-8137-15b80087f0ee" width="300px">
+
+<img src="https://github.com/user-attachments/assets/23cdb061-89b8-4391-86d1-47b53afbad7d" width="300px">
+
+<img src="https://github.com/user-attachments/assets/bc6560fa-af56-4651-8dfe-c56ede85de0c" width="300px">
+
+<img src="https://github.com/user-attachments/assets/26d0a332-0973-4aca-a4a0-0a66952f9638" width="300px">
+
+- 드롭다운 리스트, 슬라이더, 콤보박스, 라디오버튼, 입력필드, 토글, 툴팁, 스피너, 드롭다운메뉴
