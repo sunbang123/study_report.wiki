@@ -51,4 +51,4 @@
 
 ### 3주차
 
-- [250601](/sunbang123/Study_Report/wiki/GameTheoryAdvanced3)
+- [250601 콘텐츠 순환구조](/sunbang123/Study_Report/wiki/GameTheoryAdvanced3)
