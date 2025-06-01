@@ -107,11 +107,14 @@
 
 ### 2차 과제
 
-![image](https://github.com/user-attachments/assets/3fa2d96e-bd32-4a59-ac5b-af3c5d82cbf6)
-
 - 오락실 게임을 온라인화 시키자!
 - 해당 게임의 온라인화/유료화 컨셉기획서 제작
 - 해당 게임의 컨텐츠 순환구조 제작
 - 해당 게임의 오픈베타 서비스용 컨텐츠 정책문서 제작 (3개월 서비스)
 - 해당 게임의 정식 출시 컨텐츠 업데이트 정책 문서제작 (추가1개월)
 - 해당 게임의 정식 출시 이후 6개월 서비스(업데이트 포함)시 필요한 컨텐츠, 리소스 배치 및 컨텐츠, 리소스 리스트 문서 제작
+
+![image](https://github.com/user-attachments/assets/3fa2d96e-bd32-4a59-ac5b-af3c5d82cbf6)
+
+[오락실 게임 온라인화](https://docs.google.com/presentation/d/17XK17T5qUvEWk2-8vwWMAUvidG4VFsIma6WwI0dGnSA/edit?usp=sharing)
+
