@@ -93,6 +93,6 @@
 
 - 초반 중반 후반 엔드컨텐츠
 
-![image](https://github.com/user-attachments/assets/f7303105-e379-4ef2-a9d4-5af306d24a47)
+<img src="https://github.com/user-attachments/assets/f7303105-e379-4ef2-a9d4-5af306d24a47">
 
 > ex) 6시간 컨텐츠를 만들면?
