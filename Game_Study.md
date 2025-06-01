@@ -47,7 +47,7 @@
 
 ### 2주차
 
-- [250525](/sunbang123/Study_Report/wiki/GameTheoryAdvanced2)
+- [250525 UI](/sunbang123/Study_Report/wiki/GameTheoryAdvanced2)
 
 ### 3주차
 
