@@ -39,11 +39,17 @@
 
 - 레벨/직업단위로 나누어 정리
 
-### 과제: 컨텐츠 순환 구조 정리
+* * *
+
+### 1차 과제: 컨텐츠 순환 구조 정리
 
 - 플레이한 직업 종족의 초반 레벨 유저의 게임 플레이 컨텐츠 순환구조
 - 수집형 RPG의 초반 레벨 유저의 특정 자원 혹은 소모성 컨텐츠의 순환구조
 - 경험치, 자원, 장비, 재화 등의 휙득과 사용 등
+
+[메이플스토리 개편전 듀얼블레이드 콘텐츠 순환구조 분석](https://docs.google.com/presentation/d/1_7ALOI_KVtZiWPlkZRCV0rw6Syw72FbiqzohwRbTsws/edit?usp=sharing)
+
+* * *
 
 ### 컨텐츠 배치
 
@@ -97,7 +103,9 @@
 
 > ex) 6시간 컨텐츠를 만들면?
 
-### 과제
+* * *
+
+### 2차 과제
 
 ![image](https://github.com/user-attachments/assets/3fa2d96e-bd32-4a59-ac5b-af3c5d82cbf6)
 
