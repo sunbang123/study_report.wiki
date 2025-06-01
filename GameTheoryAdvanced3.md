@@ -99,6 +99,8 @@
 
 ### 과제
 
+![image](https://github.com/user-attachments/assets/3fa2d96e-bd32-4a59-ac5b-af3c5d82cbf6)
+
 - 오락실 게임을 온라인화 시키자!
 - 해당 게임의 온라인화/유료화 컨셉기획서 제작
 - 해당 게임의 컨텐츠 순환구조 제작
