@@ -15,3 +15,7 @@
 ### Unity Graphic
 
 - [ShaderLab](/sunbang123/study_report/wiki/ShaderLab)
+
+### 유니티 상태 패턴
+
+- [FSM](/sunbang123/study_report/wiki/FSM)
