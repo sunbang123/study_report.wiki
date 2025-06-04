@@ -76,3 +76,7 @@ public enum Direction
    Count
 }
 ```
+
+✅ 상태(State)를 클래스로 나누고, 상태마다 Enter/Update/Exit을 구현한다.
+✅ EnemyFSM에서 현재 상태를 관리하며 상태 전환(SwitchState)을 담당한다.
+✅ Update에서 현재 상태의 UpdateState()를 호출해 상태마다 다르게 행동하도록 한다.
