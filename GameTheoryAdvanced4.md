@@ -88,3 +88,7 @@
 #### 유한상태머신
 
 - 기본: 대기(Idle), 이동, 기본공격, 스킬
+
+> 예시: 오버워치 솔저
+
+<img src="https://github.com/user-attachments/assets/fb400c93-f640-4bf4-8600-71de1bdf7617" width="600px">
