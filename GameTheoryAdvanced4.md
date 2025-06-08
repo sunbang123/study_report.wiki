@@ -91,4 +91,4 @@
 
 > 예시: 오버워치 솔저
 
-<img src="https://github.com/user-attachments/assets/fb400c93-f640-4bf4-8600-71de1bdf7617" width="600px">
+<img src="https://github.com/user-attachments/assets/5f158064-fc8a-47c2-b456-941bd9ed0a85" width="600px">
