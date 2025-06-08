@@ -92,3 +92,5 @@
 > 예시: 오버워치 솔저
 
 <img src="https://github.com/user-attachments/assets/5f158064-fc8a-47c2-b456-941bd9ed0a85" width="600px">
+
+[롤 스몰더 캐릭터 역기획서](https://docs.google.com/presentation/d/1Aht6bWniQd-PKqPwib5rLItXnY4Jv6XcJFdFEwodpls/edit?usp=sharing)
