@@ -43,7 +43,7 @@
 
 ### 1주차
 
-- [250511](/sunbang123/Study_Report/wiki/GameTheoryAdvanced1)
+- [250511 퀘스트](/sunbang123/Study_Report/wiki/GameTheoryAdvanced1)
 
 ### 2주차
 
