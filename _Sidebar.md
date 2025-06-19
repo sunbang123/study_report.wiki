@@ -3,17 +3,10 @@
 <h1>📚Study List</h1>
   <ul>
      <li><a href="/sunbang123/sunha_report/wiki/정보처리기사">정보처리기사</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/C#">C#</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unreal-공부">Unreal</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/AfterEffects">After Effects</a></li>
      <li><a href="/sunbang123/study_report/wiki/Game_Study">게임이론</a></li>
-     <li><a href="/sunbang123/study_report/wiki/Game_Issue">게임 시사이슈</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/configuration_management">형상관리</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/git_collaboration">깃 협업</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/CleanCode">Clean Code</a></li>
-     <li><a href="/sunbang123/Study_Report/wiki/TroubleShooting">Trouble Shooting 문제해결</a
-></li>
      <li><a href="/sunbang123/Study_Report/wiki/CooperationStory">협업 스토리</a></li>
   </ul>
 
