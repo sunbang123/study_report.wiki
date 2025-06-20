@@ -26,4 +26,4 @@
 
 - [250619 & 영상레퍼런스](/sunbang123/study_report/wiki/Unreal250619)
 
-- [250620](/sunbang123/study_report/wiki/Unreal250620)
+- [250620 & 영상레퍼런스](/sunbang123/study_report/wiki/Unreal250620)
