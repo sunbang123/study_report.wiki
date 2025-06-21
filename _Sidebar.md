@@ -6,6 +6,7 @@
      <li><a href="/sunbang123/Study_Report/wiki/Csharp">C#</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unreal-공부">Unreal</a></li>
+     <li><a href="/sunbang123/Study_Report/wiki/Blender">Blender</a></li>
      <li><a href="/sunbang123/study_report/wiki/Game_Study">게임이론</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/CooperationStory">협업 스토리</a></li>
   </ul>
