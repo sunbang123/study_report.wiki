@@ -4,6 +4,10 @@ https://github.com/user-attachments/assets/f6f1d85a-118b-4789-ba2b-3e397a547dd2
 
 > 팁: ctrl+P object로 parent설정하면 얼굴 움직일때 눈코입이 같이 움직인다.
 
+<img width="341" alt="image" src="https://github.com/user-attachments/assets/47d98cff-8ce7-47fe-b3ab-c8b532235709" />
+
+> 뼈 모델링 tip. 만든 뼈는 이름을 각각지어주기. Leg.L이라고 지으면 Symmentirize했을때 Leg.R이렇게 됨. 팁을 g로 움직여서 모델링하자
+
 </details>
 
 <details><summary>Cozy Living Room</summary>
