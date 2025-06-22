@@ -39,6 +39,8 @@ GPGS(Google Play Games Services)는 구글에서 제공하는 게임 서비스 S
 두 라이브러리 모두 유니티에서 공식적으로 지원하지 않는 외부 회사(포톤의 경우 Exit Games, GPGS의 경우 Google)에서 개발한 서드파티 라이브러리에 해당
 
 
+[이사람 참고해](https://www.youtube.com/@%EC%8B%A0%EC%9E%91%EA%B2%8C%EC%9E%84/videos)
+
 <details><summary>자소서 프로토타입</summary>
 
 (방향성은 이렇게. 실제로 진행하면서 업그레이드 할 예정) _이텔릭체_ 업데이트해야되는..
