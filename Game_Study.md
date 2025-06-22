@@ -56,3 +56,7 @@
 ### 4주차
 
 - [250608 캐릭터 디자인](/sunbang123/Study_Report/wiki/GameTheoryAdvanced4)
+
+### 5주차
+
+- [250622 수업리뷰](/sunbang123/Study_Report/wiki/GameTheoryAdvanced5)
