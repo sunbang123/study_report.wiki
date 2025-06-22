@@ -24,6 +24,8 @@ GPGS 개발자 페이지 지표 확인, 스토어 관리 능력!! 어필
 
 사소한거 넣어도 이런거까지 할정도로 분야에 진심이구나~ 어필될수있음. ex. 경제발표 ppt
 
+[링커리어 게임합격자소서 참고](https://linkareer.com/cover-letter/search?keyword=%EA%B2%8C%EC%9E%84&page=1&sort=RELEVANCE&tab=all)
+
 <details><summary>자소서 프로토타입</summary>
 
 (방향성은 이렇게. 실제로 진행하면서 업그레이드 할 예정) _이텔릭체_ 업데이트해야되는..
