@@ -2,14 +2,15 @@
 
 <h1>📚Study List</h1>
   <ul>
-     <li><a href="/sunbang123/sunha_report/wiki/정보처리기사">정보처리기사</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Csharp">C#</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unreal-공부">Unreal</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Graphics">Graphics</a></li>
      <li><a href="/sunbang123/study_report/wiki/Game_Study">게임이론</a></li>
+     <li><a href="/sunbang123/study_report/wiki/Game_Issue">게임 이슈</a></li>
      <li><a href="/sunbang123/study_report/wiki/Job_Search">취업/구직</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/CooperationStory">협업 스토리</a></li>
+     <li><a href="/sunbang123/sunha_report/wiki/정보처리기사">정보처리기사</a></li>
   </ul>
 
 <h1>🗓️2학년 겨울방학</h1>
