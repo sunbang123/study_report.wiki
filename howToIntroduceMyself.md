@@ -1,3 +1,8 @@
+[플레이 영상 유튜브올리기](https://www.youtube.com/channel/UCtGqOfwJLRflLUT1rYBcuHQ)
+[개발 기록](https://www.youtube.com/channel/UCfFOEhFPrz3EoLfflhr1NGA)
+
+* * *
+
 지원 동기 - 업계, 직무
 
 장점 - 협업(회사원), 직무
