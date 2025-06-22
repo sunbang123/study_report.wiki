@@ -1,5 +1,8 @@
-[플레이 영상 유튜브올리기](https://www.youtube.com/channel/UCtGqOfwJLRflLUT1rYBcuHQ)
-[개발 기록](https://www.youtube.com/channel/UCfFOEhFPrz3EoLfflhr1NGA)
+# 자소서 잘쓰는 법
+
+- [플레이 영상 유튜브올리기](https://www.youtube.com/channel/UCtGqOfwJLRflLUT1rYBcuHQ)
+
+- [개발 기록](https://www.youtube.com/channel/UCfFOEhFPrz3EoLfflhr1NGA)
 
 * * *
 
