@@ -2,6 +2,7 @@
 
 <h1>📚Study List</h1>
   <ul>
+     <li><a href="/sunbang123/Study_Report/wiki/GameRelease">게임출시</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Csharp">C#</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Cplusplus">C++</a></li>
      <li><a href="/sunbang123/Study_Report/wiki/Unity-공부">Unity</a></li>
