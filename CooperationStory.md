@@ -1,5 +1,3 @@
-~한 어려움 ~한 문제 동료랑 ~릃 해결
-뭘 쓰고 뭘 써서 프로젝트를 다시 진행하고....
+[졸업프로젝트](https://youtu.be/_HIJov-ouEw?feature=shared)
 
-취업할때 스토리를 만들어내면 늦는다. 채용과정에서 경쟁력을 가지려면
-도전을해서 진행을하자.
+[협업 작성팁](/sunbang123/study_report/wiki/CooperationTip)
