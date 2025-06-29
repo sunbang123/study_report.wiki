@@ -78,3 +78,5 @@
 ### 테스트 케이스
 
 ![image](https://github.com/user-attachments/assets/935aedf7-a00a-46ac-b6fc-3fbb244a5732)
+
+> 사전조건과 스텝
