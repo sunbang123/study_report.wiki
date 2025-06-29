@@ -42,3 +42,23 @@
 - 명세서에 없는 방식으로 기능이 수행됨
 - 명세서에 없지만 필수적인 기능이 제대로 수행X
 - 명세서대로 동작하지만 유저의 관점에서 사용이 명백히 어려움.
+
+### 우선순위와 심각도
+
+- 우선순위 Priority
+   - 버그가 얼마나 빨리 수정되어야 하는가
+- 관리자 클라이언트와 협의
+- 유저 관점에서 이슈 판별
+   - 수익이나 유저경험을 악화 (아주 사소하더라도!) 1~4단계로 나뉨.
+- 심각도 Severity
+- QA, 테스터가 결정
+
+![image](https://github.com/user-attachments/assets/1bbe3b6b-ef8c-4319-9144-13d0b9d1dfcb)
+
+### 테스트 환경 구축
+
+- 빌드 검증 테스트 BVT (Build Verification Test)
+- 빌드 전반에 대한 내용을 빠르게 테스트 = 스모크 테스트
+- BVT 기준 참조
+
+![image](https://github.com/user-attachments/assets/3c906ebe-b7cb-4988-9f60-c5cec21ee66e)
