@@ -74,3 +74,7 @@
 
 비 기능성 테스트
 - 기능 이외의 실제 동작항목 테스트
+
+### 테스트 케이스
+
+![image](https://github.com/user-attachments/assets/935aedf7-a00a-46ac-b6fc-3fbb244a5732)
