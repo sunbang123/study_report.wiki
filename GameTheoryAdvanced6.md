@@ -80,3 +80,13 @@
 ![image](https://github.com/user-attachments/assets/935aedf7-a00a-46ac-b6fc-3fbb244a5732)
 
 > 사전조건과 스텝
+
+### 테스트 케이스의 보완
+
+- 청개구리처럼 테스트
+
+- 페르소나를 활용
+
+> 앱을 몰래 쓰는 학생 / 직장인
+
+> 성격이 너무 급한 사람
