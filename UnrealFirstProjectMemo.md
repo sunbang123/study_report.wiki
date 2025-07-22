@@ -5,3 +5,5 @@
 - 애니메이션 리타겟
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/b75e6fb5-d917-4558-9f27-0812a5c81b5c" />
+
+1:00:26
