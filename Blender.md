@@ -10,6 +10,10 @@ https://github.com/user-attachments/assets/f6f1d85a-118b-4789-ba2b-3e397a547dd2
 
 - 뼈와 캐릭터 연결은 ctrl+p with emptygroup
 
+<img width="380" height="652" alt="image" src="https://github.com/user-attachments/assets/75b866cf-4887-40c7-86c9-285f82ca1811" />
+
+- 골반뼈, 귀뼈 제작
+
 </details>
 
 <details><summary>Cozy Living Room</summary>
