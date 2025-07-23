@@ -10,12 +10,12 @@ https://github.com/user-attachments/assets/f6f1d85a-118b-4789-ba2b-3e397a547dd2
 
 - 뼈와 캐릭터 연결은 ctrl+p with emptygroup
 
-<img width="300" height="757" alt="image" src="https://github.com/user-attachments/assets/14695412-1176-4443-b38e-b6268fbf600c" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/14695412-1176-4443-b38e-b6268fbf600c" />
 
 - 골반뼈, 귀뼈 제작
 
 > 참고
-> <img width="300" height="676" alt="image" src="https://github.com/user-attachments/assets/d471386b-4341-4e75-bf7d-0208d18c3989" />
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/d471386b-4341-4e75-bf7d-0208d18c3989" />
 
 
 </details>
