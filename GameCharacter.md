@@ -16,3 +16,9 @@
 > 애니메이션 리타게팅
 
 - [유니티의 애니메이션 - 메카님애니메이션](https://learnandcreate.tistory.com/1661)
+
+# Animator
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/abe378f5-f227-4430-824f-ef944e99f6ee" />
+
+> blend - add Motion
