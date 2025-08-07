@@ -13,4 +13,4 @@
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/9767afe3-b138-41e5-a624-3d4c0b62c0e3" />
 
-애니메이션 리타게팅
+> 애니메이션 리타게팅
