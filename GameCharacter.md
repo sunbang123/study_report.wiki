@@ -6,3 +6,9 @@
 
 - Unity에서 애니메이션을 볼때 Animation Type이 Humanoid일 경우 사람 모델을 볼수있음.
 - 캐릭터 프리팹을 Drag&Drop으로 Rig를 해당 캐릭터로 바꿔서 미리볼수있다.
+
+* * *
+
+# Configure Avatar
+
+<img width="1135" height="845" alt="image" src="https://github.com/user-attachments/assets/9767afe3-b138-41e5-a624-3d4c0b62c0e3" />
