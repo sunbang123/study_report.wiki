@@ -11,6 +11,6 @@
 
 # Configure Avatar
 
-<img width="1135" height="845" alt="image" src="https://github.com/user-attachments/assets/9767afe3-b138-41e5-a624-3d4c0b62c0e3" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/9767afe3-b138-41e5-a624-3d4c0b62c0e3" />
 
 애니메이션 리타게팅
