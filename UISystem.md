@@ -1,0 +1,3 @@
+<img width="426" height="462" alt="image" src="https://github.com/user-attachments/assets/434fc7e3-c25a-46cd-aea3-25ba4a34655c" />
+
+> 3D 맵에서 2D버튼을 누르면 UI 요소들의 피벗 수정을 할수있다.
