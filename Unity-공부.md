@@ -24,3 +24,8 @@
 ### 게임 캐릭터
 
 - [GameCharacter](/sunbang123/study_report/wiki/GameCharacter)
+
+### 애니메이션
+
+- KeyFrame 애니메이션
+- State 애니메이션
