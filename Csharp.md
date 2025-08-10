@@ -16,3 +16,5 @@
 
 - [C# Reflection](https://learn.microsoft.com/ko-kr/dotnet/csharp/advanced-topics/reflection-and-attributes/)
 > 프로그램 실행 도중에 객체의 정보를 조사하거나, 다른 모듈에 선언된 인스턴스를 생성하거나, 기존 개체에서 형식을 가져오고 해당하는 메소드를 호출, 또는 해당 필드와 속성에 접근할 수 있는 기능을 제공
+
+- 이름짓기 recursive : 재귀적
