@@ -34,7 +34,7 @@ public class MultiSceneLoader : MonoBehaviour
 
 ##### Fusionbootstrap.cs 스크립트 파일에서 사용하는 모습
 
-<img width="224" height="194" alt="image" src="https://github.com/user-attachments/assets/0b0eeba0-aa9f-4b20-93f6-826e0bfd3fec" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/0b0eeba0-aa9f-4b20-93f6-826e0bfd3fec" />
 
 ```
 var sceneInfo = new NetworkSceneInfo();
