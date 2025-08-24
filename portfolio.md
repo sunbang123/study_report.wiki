@@ -1,3 +1,9 @@
+# 기획
+
+- [오목](https://docs.google.com/spreadsheets/d/1oOPmOgKatTJdgQdClGM5cRrBNtwlpVXFdl_jb2xMMhc/edit?usp=sharing)
+
+- [스포츠클럽](https://docs.google.com/spreadsheets/d/1pCIJDD06emtsVOJEW3Sdu1S9_HOWuf8hXfsUaOxpAp4/edit?usp=sharing)
+
 # 취준
 
 - 10월 목표로 !!! 추석이후로~ 포폴2개
