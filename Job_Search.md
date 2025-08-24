@@ -4,7 +4,7 @@
 
 <a href="/sunbang123/study_report/wiki/gamejob">게임잡 채용정보 찾아보기</a>
 
-<a href="/sunbang123/study_report/wiki/취업준비">취업준비 진행과정</a>
+<a href="/sunbang123/study_report/wiki/portfolio">포트폴리오 진행과정</a>
 
 "트리플 A 인재"는 일반적으로 특정 역량을 갖춘 인재
 
