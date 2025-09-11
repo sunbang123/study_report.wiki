@@ -29,8 +29,6 @@ GPGS 개발자 페이지 지표 확인, 스토어 관리 능력!! 어필
 
 프로그래밍 포폴은 기술스택
 
-사소한거 넣어도 이런거까지 할정도로 분야에 진심이구나~ 어필될수있음. ex. 경제발표 ppt
-
 [링커리어 게임합격자소서 참고](https://linkareer.com/cover-letter/search?keyword=%EA%B2%8C%EC%9E%84&page=1&sort=RELEVANCE&tab=all)
 
 서드파티 SDK 활용능력
