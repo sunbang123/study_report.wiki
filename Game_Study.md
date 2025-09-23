@@ -64,3 +64,9 @@
 ### 7주차
 
 - [250629 QA](/sunbang123/Study_Report/wiki/GameTheoryAdvanced6)
+
+* * *
+
+Final
+
+- [250923 DataTable](/sunbang123/Study_Report/wiki/GameTheoryAdvancedFin)
