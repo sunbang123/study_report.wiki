@@ -8,7 +8,7 @@
 
 Spine
 
-https://github.com/EsotericSoftware/spine-scripts
+[포토샵에서 스파인 변환](https://github.com/EsotericSoftware/spine-scripts)
 
 첫 스파인
 
