@@ -6,6 +6,11 @@
 
 * * *
 
-AI Mesh 툴
+Spine
 
-- [meshy.ai](https://www.meshy.ai/discover)
+https://github.com/EsotericSoftware/spine-scripts
+
+첫 스파인
+
+https://github.com/user-attachments/assets/37e25980-5e60-4966-99bb-1c21b535b27c
+
