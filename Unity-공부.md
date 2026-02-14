@@ -12,6 +12,10 @@
 
 - [Trail Renderer](/sunbang123/study_report/wiki/TrailRenderer)
 
+### Unity 3D Physics
+
+- [3D Rigidbody & Material](/sunbang123/study_report/wiki/3DRigidbodyMaterial)
+
 ### Unity Graphic
 
 - [ShaderLab](/sunbang123/study_report/wiki/ShaderLab)
